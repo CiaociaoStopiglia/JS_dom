@@ -1,0 +1,106 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: 'inter';
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    font-family: "Gloria Hallelujah", cursive;
+    background-color: #333;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color:#ffffff;
+    text-decoration: none;
+    font-size: 23px
+}
+
+.menu a:hover {
+    color: #ffffff
+}
+
+.sobre {
+    text-align: center;
+   padding: 15px 30px;
+   justify-content: space-between;
+   align-items: center;
+
+   margin: 40px;
+   border-radius: 10px;
+}
+
+.habilidades {
+    text-align: center;
+    padding: 15px 30px;
+    margin: 40px;
+    border-radius: 10px;
+}
+
+.contato {
+    text-align: center;
+    padding: 15px 30px;
+    margin: 40px;
+    border-radius: 10px;
+    justify-content: space-between;
+    gap: 100px
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.modos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.modos button {
+    width: 150px;
+        background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 20px;
+}
+
+body.claro {
+     transition: background-color 0.5s ease, color 0.5s ease;
+    color:#000000;
+    color: #222;
+}
+
+/* 🌙 Tema Escuro */
+body.escuro {
+     transition: background-color 0.5s ease, color 0.5s ease;
+    color: white;
+    background-color: #121212;
+    color: #f2f2f2;
+}
